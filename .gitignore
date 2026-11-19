@@ -1,0 +1,37 @@
+# ===== Python =====
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== IDE / 编辑器 =====
+.idea/
+*.iml
+.vscode/
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 模型权重 =====
+# model_state.pdparams 约 390MB，超过 GitHub 单文件 100MB 硬限制；
+# 运行 china_writing_train/train.py 可重新生成。config/vocab 等小文件仍需提交。
+china_writing_train/saved_model/*.pdparams
+china_writing_train/saved_model/*.pdopt
+
+# ===== 运行产物 =====
+china_writing_train/prediction_results.csv
+china_writing_train/high_confidence_candidates.csv
+
+# ===== 根目录下的重复工作副本 =====
+# 数据的正式位置是各子项目的 data/ 目录（见 README「目录结构」）：
+#   chinese_writing_project/data/annotation_template_1~4.xlsx
+#   china_writing_train/data/train_1~4.csv
+# 根目录这些同名文件仅为本地运行方便而复制，不纳入版本控制，避免同一份数据存两遍。
+/annotation_template_*.xlsx
+/train_*.csv
+/preprocess.py
